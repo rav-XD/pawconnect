@@ -63,7 +63,7 @@ def emoji(t):
     return {"Dog": "🐶", "Cat": "🐱"}.get(t, "🐾")
 
 def photo(name):
-    for ext in ("jpg", "jpeg", "png", "webp"):
+    for ext in ("jpg", "jpeg", "png", "webp", "gif"):
         if os.path.exists(os.path.join(IMAGES, name + "." + ext)):
             return "/static/images/" + name + "." + ext
     return None
